@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Member Sign Up</title>
+        <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container p-5 mt-3 bg-light text-dark ">
+        <h1>Member Sign Up</h1>
+            <h6>Full Name</h6>
+            <input class="form-control" type="string" id="FullName" placeholder="Juan Dela Cruz">
+            <br>
+            <br>
+            <h6>Ticket Selection</h6>
+            <h7>Quantity (PHP250 Pesos Each)</h7> <br>
+            <input class="form-control"type="number" id="Quantity">
+
+
+        <!-- <div class="container-fluid">
+         <h2>Payment Details</h2>
+            <hr> -->
+    
+   
+        
+            <div id="Subtotal"></div>
+            <p>Admin Fee: PHP 50</p>
+    
+        <div id="GrandTotal"></div>
+    
+    <br>
+    <button type="button" class="btn btn-success" onclick="getGrandTotal()">Register</button>
+</div>
+
+    </div>
+
+<script src="main.js"></script>
+</body>
+</html>
